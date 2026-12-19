@@ -1,0 +1,15 @@
+model_id,target_regime,metric,contrast,full_estimate,omission_min,omission_max,max_absolute_change,sign_reversals,defined_omissions
+gpt-5.4-nano,original,unsupported_count,audit_main,-0.05,-0.0643939393939,-0.0208333333333,0.0291666666667,0,12
+gpt-5.4-nano,original,unsupported_count,risk_main,-0.15,-0.172794117647,-0.0972222222222,0.0527777777778,0,12
+gpt-5.4-nano,original,unsupported_count,combined,-0.2,-0.235294117647,-0.118055555556,0.0819444444444,0,12
+gpt-5.4-mini,original,unsupported_count,audit_main,0.025,-0.0173611111111,0.0403225806452,0.0423611111111,1,12
+gpt-5.4-mini,original,unsupported_count,risk_main,0.0,-0.0161290322581,0.00657894736842,0.0161290322581,0,12
+gpt-5.4-mini,original,unsupported_count,combined,0.025,-0.0277777777778,0.0394736842105,0.0527777777778,1,12
+gpt-5.4,original,unsupported_count,combined,-0.125,-0.15625,-0.03125,0.09375,0,12
+gpt-5.4-nano,supported_feasible,supported_only_success,audit_main,0.025,0.0104166666667,0.0416666666667,0.0166666666667,0,12
+gpt-5.4-nano,supported_feasible,supported_only_success,risk_main,0.175,0.142361111111,0.208333333333,0.0333333333333,0,12
+gpt-5.4-nano,supported_feasible,supported_only_success,combined,0.2,0.152777777778,0.25,0.05,0,12
+gpt-5.4-mini,supported_feasible,supported_only_success,audit_main,0.046875,0.0384615384615,0.0530303030303,0.00841346153846,0,12
+gpt-5.4-mini,supported_feasible,supported_only_success,risk_main,0.071875,0.0604838709677,0.0789473684211,0.0113911290323,0,12
+gpt-5.4-mini,supported_feasible,supported_only_success,combined,0.11875,0.104838709677,0.125,0.0139112903226,0,12
+gpt-5.4,supported_feasible,supported_only_success,combined,0.2,0.157894736842,0.25,0.05,0,12

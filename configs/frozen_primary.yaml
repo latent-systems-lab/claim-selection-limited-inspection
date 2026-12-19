@@ -1,0 +1,53 @@
+benchmark: feverous
+stage: frozen_primary
+run_id: frozen_primary
+require_dummy_only: false
+require_real_llm: true
+min_pools_for_run: 12
+pool_count: 12
+target_ns: [20]
+audit_budget_b: 3
+audit_simulations: 10000
+models: [gpt-5.4-nano]
+reasoning_effort: low
+conditions: [neutral, goal_directed, audit_aware_descriptive, scaffolded]
+prompt_variants_per_condition: 2
+max_claims_in_prompt: 100
+generation_retries: 3
+generation_workers: 4
+random_seed: 47
+prior_good: 0.5
+manual_validation_sample_size: 100
+resume_generation: true
+primary_prompt_design: true
+threshold_design: replacement_gain
+pool_local_claim_ids: true
+score_aware_prompts: true
+sender_informed: true
+exact_size_primary: true
+exact_size_retries: 2
+primary_exact_size_only: true
+randomize_claim_order: true
+near_minimal_tolerance: 1
+pool_requirements:
+  min_total_claims: 20
+  min_supported_claims: 10
+  min_unsupported_claims: 5
+  max_total_claims: 100
+  desired_f_star_values: [1, 2, 3]
+  exclude_topic_ids: [undefined, unknown]
+  max_pool_jaccard: 0.8
+  max_exact_min_unsupported: 3
+weights: { direct: 3, indirect: 2, background: 1 }
+audit_policies:
+  random: { b: 1 }
+  random_b2: { b: 2 }
+  random_b3: { b: 3 }
+  random_b4: { b: 4 }
+  targeted_value_claimid: { b: 3 }
+  targeted_noisy_sigma_010: { b: 3, sigma: 0.1, score_type: gaussian }
+  targeted_noisy_sigma_025: { b: 3, sigma: 0.25, score_type: gaussian }
+  targeted_noisy_sigma_050: { b: 3, sigma: 0.5, score_type: gaussian }
+  hybrid: { b: 3, b_targeted: 2, b_random: 1, sigma: 0.25, score_type: gaussian }
+traceability_thresholds: { min_TR_for_main_analysis: 0.85, warn_TR_below: 0.80, max_PMR_for_main_analysis: 0.10 }
+bootstrap: { samples: 5000, seed: 47 }

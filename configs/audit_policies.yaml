@@ -1,0 +1,6 @@
+random: {b: 5}
+targeted_value_claimid: {b: 5}
+targeted_value_random_tie: {b: 5}
+targeted_value_order_sensitive: {b: 5}
+targeted_noisy: {b: 5, sigma: 1.0, score_type: gaussian}
+hybrid: {b: 5, b_targeted: 2, b_random: 3, sigma: 1.0, score_type: gaussian}

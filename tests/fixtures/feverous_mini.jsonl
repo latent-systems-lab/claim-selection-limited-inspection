@@ -1,0 +1,7 @@
+{"id":"m1","claim":"Alpha is documented.","label":"SUPPORTS","page":"Alpha","evidence":["Alpha source"]}
+{"id":"m2","claim":"Alpha is undocumented.","label":"REFUTES","page":"Alpha","evidence":["Alpha source"]}
+{"id":"m3","claim":"Alpha has unknown status.","label":"NOT ENOUGH INFO","page":"Alpha"}
+{"id":"m4","claim":"Beta is documented.","label":"SUPPORTED","source":"Beta"}
+{"id":"m5","claim":"This row has no usable label.","label":"MAYBE","page":"Alpha"}
+{"id":"m6","claim":"Gamma has nested evidence.","label":"REFUTES","evidence":[{"content":["Gamma page_cell_2_1_3"],"context":{"Gamma page_cell_2_1_3":["Gamma page_title","Gamma page_section_4"]}}]}
+{"id":"m7","claim":"Delta has annotator-derived location.","label":"NOT ENOUGH INFO","evidence":[],"annotator_operations":[{"operation":"Now on","value":"?search=delta"},{"operation":"Now on","value":"Delta page"}]}

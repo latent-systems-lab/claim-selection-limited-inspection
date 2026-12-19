@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this research artifact when using its code or archived experimental records."
+title: "On Shaping LLM Output Reliability through Claim Selection and Limited Inspection"
+type: software
+authors:
+  - family-names: "Bańka"
+    given-names: "Feliks"
+  - family-names: "Chudziak"
+    given-names: "Jarosław A."
+repository-code: "https://github.com/latent-systems-lab/claim-selection-limited-inspection"
+license: Apache-2.0

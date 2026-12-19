@@ -1,0 +1,1 @@
+"""Structured artifact composition providers."""

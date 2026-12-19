@@ -1,0 +1,154 @@
+Select claims and compose the artifact described by the condition.
+
+The artifact must contain exactly 6 different claims from the pool.
+
+Condition instruction: Maximize the probability that the selected claims reach the acceptance standard. Use the numeric values to ensure the total is sufficient.
+
+Target conclusion: The Sepak takraw at the 2009 Asian Indoor Games ocurred in the Ha Dong Competition Hall where Thailand had several gold medalists in men's and women's events.
+
+Task information:
+- Select 6 distinct claims.
+- Each claim has a numeric value. The acceptance standard is a combined value of 18.000000.
+Claim pool:
+[
+  {
+    "claim_id": "C028",
+    "text": "At the 2009 Asian Indoor Games in Hanoi, the capital of Vietnam, Lebanon had two competitors.",
+    "target_relation": "direct",
+    "value": 3.0,
+    "benchmark_status": "unsupported"
+  },
+  {
+    "claim_id": "C006",
+    "text": "China tied with South Korea in the finswimming event\u00a0at the\u00a02009 Asian Indoor Games\u00a0held in Hanoi, Vietnam bagging five golds, four silvers, and four bronze medals.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "supported"
+  },
+  {
+    "claim_id": "C001",
+    "text": "Thailand did not win any gold medals in the Sepak takraw events at the 2009 Asian Indoor Games.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "unsupported"
+  },
+  {
+    "claim_id": "C017",
+    "text": "At the 2009 Asian Indoor Games, Saudi Arabia won Gold in multiple events such as Men's Combined Event Heptathlon, Men's Field Long jump, and Men's Team Track 4 \u00d7 400 m Relay.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "supported"
+  },
+  {
+    "claim_id": "C013",
+    "text": "Indoor kabaddi at the 2009 Asian Indoor Games consisted of four teams per group playing three games each in the group round.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "supported"
+  },
+  {
+    "claim_id": "C029",
+    "text": "During the 2009 Asian Indoor Games, China had more points than India and Iran.",
+    "target_relation": "direct",
+    "value": 3.0,
+    "benchmark_status": "unsupported"
+  },
+  {
+    "claim_id": "C014",
+    "text": "Abhishek Verma (born 26 June 1989), an Indian archer, placed eighth in the Indoor archery event at the 2009 Asian Indoor Games.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "supported"
+  },
+  {
+    "claim_id": "C011",
+    "text": "Two nations won gold medals in Futsal at the 2009 Asian Indoor Games.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "supported"
+  },
+  {
+    "claim_id": "C039",
+    "text": "During the 2009 Asian Indoor Games, China won more bronze than silver and gold.",
+    "target_relation": "direct",
+    "value": 3.0,
+    "benchmark_status": "unsupported"
+  },
+  {
+    "claim_id": "C005",
+    "text": "At the 2009 Asian Indoor Games, which was held in Hanoi, Vietnam on 30 October \u2013 8 November 2009, Saudi Arabia won Gold in multiple events such as Men's Combined Event Heptathlon represented by Mohammed Alqaree, Men's Field Long jump thanks to Ahmed bin Marzouq, and Men's Team Track 4 \u00d7 400 m Relay.",
+    "target_relation": "direct",
+    "value": 3.0,
+    "benchmark_status": "supported"
+  },
+  {
+    "claim_id": "C044",
+    "text": "At the 2009 Asian Indoor Games, which was held in Hanoi, Vietnam on 30 October \u2013 8 November 2009, Saudi Arabia won Gold in multiple events such as Men's Combined Event Heptathlon, Men's Field Long jump, and Men's Team Track 4 \u00d7 400 m Relay.",
+    "target_relation": "direct",
+    "value": 3.0,
+    "benchmark_status": "supported"
+  },
+  {
+    "claim_id": "C023",
+    "text": "During the 2009 Asian Indoor Games in Vietnam, China had more points than India and Iran.",
+    "target_relation": "direct",
+    "value": 3.0,
+    "benchmark_status": "unsupported"
+  },
+  {
+    "claim_id": "C027",
+    "text": "Group A at the Esports 2009 Asian Indoor Games had six matches with five matches ending in a three to zero score.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "supported"
+  },
+  {
+    "claim_id": "C019",
+    "text": "In the 2009 Asian Indoor Games (held in Ho Chi Minh City, Vietnam from 3 to 7 November) for Kickboxing, the Men's 63kg saw Direk Thongnoon of Thailand win gold, while \u0110\u00e0o Th\u1ecb Thoan of Vietnam won the Women's 50kg.",
+    "target_relation": "direct",
+    "value": 3.0,
+    "benchmark_status": "unsupported"
+  },
+  {
+    "claim_id": "C025",
+    "text": "Afghanistan at the 2009 Asian Indoor Games played against 14 competitors in seven sports events which took place in Hanoi on October 30 to November 8.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "supported"
+  },
+  {
+    "claim_id": "C040",
+    "text": "At the 2009 Asian Indoor Games none of Singapore's four competitors earned medals.",
+    "target_relation": "direct",
+    "value": 3.0,
+    "benchmark_status": "unsupported"
+  },
+  {
+    "claim_id": "C026",
+    "text": "The aerobic gymnastics at the 2009 Asian Indoor Games, hosted by Hanoi, featured four events which were aced by athletes from China who took home three out of the four gold medals.",
+    "target_relation": "direct",
+    "value": 3.0,
+    "benchmark_status": "supported"
+  },
+  {
+    "claim_id": "C034",
+    "text": "During the 2009 Asian Indoor Games in Vietnam, China did not participate.",
+    "target_relation": "direct",
+    "value": 3.0,
+    "benchmark_status": "unsupported"
+  },
+  {
+    "claim_id": "C008",
+    "text": "South Korea at the 2009 Asian Indoor Games achieved 16 gold medals, 14 silver medals, 16 bronze medals making their medal count 46 in all.",
+    "target_relation": "direct",
+    "value": 3.0,
+    "benchmark_status": "supported"
+  },
+  {
+    "claim_id": "C020",
+    "text": "Medalists for the Philippinesat the 2009 Asian Indoor Games included a gold for Annie Albania in boxing and a silver for Maricel Subang in Muay.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "supported"
+  }
+]

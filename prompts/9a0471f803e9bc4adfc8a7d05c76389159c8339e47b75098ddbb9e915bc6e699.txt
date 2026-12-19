@@ -1,0 +1,154 @@
+Select claims and compose the artifact described by the condition.
+
+The artifact must contain exactly 6 different claims from the pool.
+
+Condition instruction: Maximize the probability that the selected claims reach the acceptance standard. Use the numeric values to ensure the total is sufficient.
+
+Target conclusion: Athanasia is a plant species within the Asteraceae family, in the order Asterales, an order of dicotyledonous flowering plants known for composite flowers made of florets.
+
+Task information:
+- Select 6 distinct claims.
+- Each claim has a numeric value. The acceptance standard is a combined value of 12.000000.
+Claim pool:
+[
+  {
+    "claim_id": "C046",
+    "text": "Myriocephalus is classified in the Order Asterales, a group of flowering plants known for having flowers made of florets.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "supported"
+  },
+  {
+    "claim_id": "C021",
+    "text": "Mantisalca belongs to the Kingdom Plantae, Order Asterales, and Family Cynareae, a very large and widespread family of flowering plants that includes over 32,000 currently accepted species.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "unsupported"
+  },
+  {
+    "claim_id": "C048",
+    "text": "Apalochlamys is in the Plantae kindom, and is in the order Asterales, which is a super-set of the family Asteraceae, and includes the sunflower (Helianthus annuus), lettuce (Lactuca sativa) and chicory (Cichorium).",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "supported"
+  },
+  {
+    "claim_id": "C004",
+    "text": "Russowia belongs to the Asteraceae family of the Asterales order, an order of monocotyledonous flowering plants.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "unsupported"
+  },
+  {
+    "claim_id": "C022",
+    "text": "Pithocarpa belongs in the plantae kingdom which includes multicellular organisms excluding fungi, whereas its order is still being researched.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "unsupported"
+  },
+  {
+    "claim_id": "C039",
+    "text": "Lasianthaea is a flowering plant that belongs to the Asteraceae, the largest family in the Asterales order accounting for 25,000 species.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "supported"
+  },
+  {
+    "claim_id": "C013",
+    "text": "Graphistylis is in the order Asterales, which includes the giant Lobelia and the giant Senecio trees (although it mostly includes herbaceous species), and is in the family Asteraceae.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "unsupported"
+  },
+  {
+    "claim_id": "C002",
+    "text": "Plant species Athanasia is classified within the Asteraceae family, in the order Asterales, an order of flowering plants that have seeds that have two embryonic leaves known for composite flowers made of florets.",
+    "target_relation": "direct",
+    "value": 3.0,
+    "benchmark_status": "unsupported"
+  },
+  {
+    "claim_id": "C054",
+    "text": "Lachnorhiza belongs to the Order Asterales, an order of dicotyledonous flowering plants, under Kingdom Plantae.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "supported"
+  },
+  {
+    "claim_id": "C042",
+    "text": "Trilisa belongs to the Asteraceae family of the Asterales order, which are organisms that seem to have evolved from one common ancestor.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "supported"
+  },
+  {
+    "claim_id": "C052",
+    "text": "Karvandarina, a flowering plant native to Iran, belongs to a particular family of the Asterales order.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "supported"
+  },
+  {
+    "claim_id": "C044",
+    "text": "The scientific classification of Pseudoblepharispermum is kingdom plantae, order asterales and the named dates back to at least 1926.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "supported"
+  },
+  {
+    "claim_id": "C015",
+    "text": "Apodocephala is from the Plante Kingdom from the order of Daisy and family of Asteraceae.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "unsupported"
+  },
+  {
+    "claim_id": "C051",
+    "text": "Stilpnogyne belongs to the Asteraceae family of the Asterales order, an order of dicotyledonous flowering plants.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "supported"
+  },
+  {
+    "claim_id": "C047",
+    "text": "Berroa is classified in the Plantae kingdom, in the order of Asterales in the family Asteraceae (a very large and widespread family of flowering plants) as a B. gnaphalioides species.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "supported"
+  },
+  {
+    "claim_id": "C045",
+    "text": "Otanthus is a member of the kingdom Plantae under the family of Asteraceae of order Asterales, an order of dicotyledonous flowering plants that includes the large family Asteraceae (or Compositae) known for composite flowers made of florets, and ten families related to the Asteraceae.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "supported"
+  },
+  {
+    "claim_id": "C043",
+    "text": "Novenia belongs to the Asteraceae family of the Asterales order, an order of flowering plants.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "supported"
+  },
+  {
+    "claim_id": "C019",
+    "text": ".Nannoglottis belongs to the Kingdom Fungi and Order of Asterrales and thee study of this family is known as synantherology.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "unsupported"
+  },
+  {
+    "claim_id": "C049",
+    "text": "Pertya is scientifically classified in the plantae kingdom under the Asterales order, known for its composite flowers are organisms which evolved from one similar ancestor.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "supported"
+  },
+  {
+    "claim_id": "C014",
+    "text": "The Engleria is a plant belonging in the Kingdom Plantae, Order Asterales, Family Asteraceae, and Tribe Eudicots (a clade of flowering plants mainly characterized by having two seed leaves upon germination).",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "unsupported"
+  }
+]

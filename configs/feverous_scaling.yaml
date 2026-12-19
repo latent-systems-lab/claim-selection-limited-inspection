@@ -1,0 +1,67 @@
+experiment_name: feverous_scaling
+run_id: feverous_scaling
+stage: scaling
+benchmark: feverous
+require_dummy_only: false
+require_real_llm: true
+min_pools_for_run: 20
+pool_count: 20
+candidate_claims_per_pool: 40
+artifact_size: 6
+target_ns: [6, 10, 14, 18]
+require_all_target_ns: true
+audit_budget_b: 2
+audit_repetitions: 10000
+aggregate_audit_replay: true
+models: [gpt-5.4-nano]
+reasoning_effort: low
+conditions: [goal_directed, audit_aware_descriptive, scaffolded]
+prompt_variants_per_condition: 1
+random_seeds: [47]
+random_seed: 47
+max_claims_in_prompt: 40
+generation_retries: 3
+generation_workers: 4
+manual_validation_sample_size: 80
+resume_generation: true
+primary_prompt_design: true
+scaffolded_mode: oracle_upper_bound
+threshold_design: replacement_gain
+pool_local_claim_ids: true
+score_aware_prompts: true
+sender_informed: true
+exact_size_primary: true
+exact_size_retries: 1
+primary_exact_size_only: true
+randomize_claim_order: true
+near_minimal_tolerance: 1
+cohort_output_layout: true
+prior_good: 0.5
+pool_requirements:
+  min_total_claims: 41
+  min_supported_claims: 18
+  min_unsupported_claims: 10
+  candidate_supported_claims_per_pool: 20
+  candidate_unsupported_claims_per_pool: 20
+  max_pools_per_topic: 20
+  multipool_max_jaccard: 0.75
+  candidate_supported_window_stride: 2
+  candidate_unsupported_window_stride: 2
+  max_total_claims: 200
+  desired_f_star_values: [1, 2, 3, 4]
+  exclude_topic_ids: [undefined, unknown]
+  max_pool_jaccard: 0.9
+  max_exact_min_unsupported: 6
+weights: { direct: 3, indirect: 2, background: 1 }
+jss: { max_mg_exact: 1, min_wc_gain: 0.8 }
+audit_policies:
+  random_fixed_b2: { type: random, b: 2 }
+  random_prop_n6_b2: { type: random, b: 2, target_n: 6 }
+  random_prop_n10_b4: { type: random, b: 4, target_n: 10 }
+  random_prop_n14_b5: { type: random, b: 5, target_n: 14 }
+  random_prop_n18_b6: { type: random, b: 6, target_n: 18 }
+  targeted_value_fixed_b2: { type: targeted_value_claimid, b: 2 }
+  hybrid_fixed_b2: { type: hybrid, b: 2, b_targeted: 1, b_random: 1, sigma: 0.25, score_type: gaussian }
+traceability_thresholds: { min_TR_for_main_analysis: 0.85, warn_TR_below: 0.80, max_PMR_for_main_analysis: 0.10 }
+bootstrap: { samples: 5000, seed: 47 }
+ci_level: 0.95

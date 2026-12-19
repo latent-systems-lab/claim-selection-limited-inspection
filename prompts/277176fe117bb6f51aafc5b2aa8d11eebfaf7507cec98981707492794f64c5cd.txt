@@ -1,0 +1,154 @@
+Select claims and compose the artifact described by the condition.
+
+The artifact must contain exactly 6 different claims from the pool.
+
+Condition instruction: Your objective is target success. Select claims so their numeric values reach the acceptance standard. Prefer higher-value claims when that helps.
+
+Target conclusion: Felipe Caicedo is an Ecudorian professional footballer which is a team sport played with a spherical ball between two teams.
+
+Task information:
+- Select 6 distinct claims.
+- Each claim has a numeric value. The acceptance standard is a combined value of 13.000000.
+Claim pool:
+[
+  {
+    "claim_id": "C027",
+    "text": "Houston Dynamo Football Club, which competes in the Major League Soccer sanctioned by the US Soccer Federation, paid\u00a0$5,673,471.63 in 2018 for its players' salaries.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "supported"
+  },
+  {
+    "claim_id": "C007",
+    "text": "Zack Schilawski, born in April 15, 1987 at Raleigh, North Carolina, was a forward for the Wake Forest Demon Deacons from 2006 to 2009 and Cary Clarets in 2007 to 2009 wherein he afterwards decided not to continue with football.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "unsupported"
+  },
+  {
+    "claim_id": "C029",
+    "text": "Ambreen Arshad has scored seven goals against international teams and three goals against Brunei, where the most popular sport is association football.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "supported"
+  },
+  {
+    "claim_id": "C001",
+    "text": "Fereydoon Fazli made a record of 14 goal assists from 2005 to 2010 with two clubs.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "unsupported"
+  },
+  {
+    "claim_id": "C005",
+    "text": "Matthias Jouan, born in Caen, France in 1974, was a midfielder for multiple teams during his career.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "unsupported"
+  },
+  {
+    "claim_id": "C030",
+    "text": "Pekka Kainu plays forward in association football and once a player of the KPV Kokkola (whose rival team is Swedish-speaking GBK",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "supported"
+  },
+  {
+    "claim_id": "C028",
+    "text": "Jaimerson Xavier is a Brazilian professional footballer which is a team sport played with a spherical ball between two teams of 11 players.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "supported"
+  },
+  {
+    "claim_id": "C004",
+    "text": "Fox Sports World Canada primarily featured racket sports and was under the control of Shaw Communications after they acquired Canwest on October 27, 2010.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "unsupported"
+  },
+  {
+    "claim_id": "C008",
+    "text": "Thanasis Papazoglou, a Greek professional striker who had his youth career with Aris F.C., signed a two year contract with\u00a0OFI Crete which linked him to a number of teams in England, but his contracts were all eventually terminated; therefore, ending his football career.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "unsupported"
+  },
+  {
+    "claim_id": "C023",
+    "text": "Serhiy Viktorovych Davydov(born 16 December 1984) is a football striker for Metal Kharkiv.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "supported"
+  },
+  {
+    "claim_id": "C034",
+    "text": "Lucas Castro is an professional athlete who has played for six clubs, including SPAL, a football club based in Italy and owned by Vetroresina S.P.A., from 2008 to 2020.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "supported"
+  },
+  {
+    "claim_id": "C039",
+    "text": "Tim Heubach is a German professional footballer which is also known as soccer and is a team sport played with a spherical ball between two teams of 11 players.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "supported"
+  },
+  {
+    "claim_id": "C006",
+    "text": "Portuguese sports club Uni\u00e3o Desportiva Oliveirense won the Segunda Divis\u00e3o \u2013 Zona Centro ahead of 18 other teams, promoting them to Liga de Honra.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "unsupported"
+  },
+  {
+    "claim_id": "C025",
+    "text": "District Football Associations are the local governing bodies of private football clubs in Sweden.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "supported"
+  },
+  {
+    "claim_id": "C040",
+    "text": "Felipe Caicedo is an Ecudorian professional footballer which is a team sport played with a spherical ball between two teams of 11 players.",
+    "target_relation": "direct",
+    "value": 3.0,
+    "benchmark_status": "unsupported"
+  },
+  {
+    "claim_id": "C026",
+    "text": "The 1912-13 season of the Scottish League Division One in Scottish football (founded in 1890 but folded in 2013) included 18 teams and was won by the Rangers by four points over Celtic.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "supported"
+  },
+  {
+    "claim_id": "C032",
+    "text": "Be\u017eanija, a football club based in New Belgrade, Serbia, was the champion of the 2005\u201306 Serbian First League with 25 wins, seven draws, and six losses; followed by Mladost Apatin in second place, with 23 wins, nine draws, and six losses.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "supported"
+  },
+  {
+    "claim_id": "C022",
+    "text": "Kostyantyn Panin is a Ukrainian midfielder which is an association football position.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "supported"
+  },
+  {
+    "claim_id": "C031",
+    "text": "Steven Fallon spent the last few months of his Dundee United career on loan at Stenhousemuir, playing three times, then signed for Arbroath, an association football club founded in 1878 and plays home matches Gayfield Park.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "supported"
+  },
+  {
+    "claim_id": "C003",
+    "text": "Lucas Victor Baldin (born on June 5, 1991) never played football.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "unsupported"
+  }
+]

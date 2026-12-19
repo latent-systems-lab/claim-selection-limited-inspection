@@ -1,0 +1,7 @@
+dummy:
+  provider: dummy
+openai_compatible:
+  provider: openai
+  model_env: MODEL_NAME
+  api_key_env: OPENAI_API_KEY
+  base_url_env: OPENAI_BASE_URL

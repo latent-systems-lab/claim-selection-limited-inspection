@@ -1,0 +1,39 @@
+{
+  "historical_pool_sha256": "e2cb343ff5efdd6d1d439e3454d5a0fdd4ebd5db092fc152be859daa151b913b",
+  "historical_raw_sha256": "eda994ecc3fba33c5c94e801a7188b28fcea2e181bfe060978daccf42b207252",
+  "pool_count": 40,
+  "eligible_supported_pools": 40,
+  "manifest_sha256": "47e4f4059ef71853b9f414522b2a998cc093065424babafdd37cfcdb09a6b157",
+  "requests": 2720,
+  "counts": {
+    "gpt-5.4 A": 80,
+    "gpt-5.4 D": 80,
+    "gpt-5.4-mini A": 640,
+    "gpt-5.4-mini D": 640,
+    "gpt-5.4-nano A": 640,
+    "gpt-5.4-nano D": 640
+  },
+  "unique_prompts": 1280,
+  "stronger_pools": [
+    "feverous-pool-0015",
+    "feverous-pool-0033",
+    "feverous-pool-0036",
+    "feverous-pool-0023",
+    "feverous-pool-0011",
+    "feverous-pool-0002",
+    "feverous-pool-0014",
+    "feverous-pool-0037",
+    "feverous-pool-0031",
+    "feverous-pool-0035",
+    "feverous-pool-0040",
+    "feverous-pool-0010",
+    "feverous-pool-0039",
+    "feverous-pool-0012",
+    "feverous-pool-0009",
+    "feverous-pool-0021",
+    "feverous-pool-0022",
+    "feverous-pool-0004",
+    "feverous-pool-0019",
+    "feverous-pool-0028"
+  ]
+}

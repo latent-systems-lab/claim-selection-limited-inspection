@@ -1,0 +1,65 @@
+experiment_name: feverous_artifact_size
+run_id: feverous_artifact_size
+stage: primary
+benchmark: feverous
+require_dummy_only: false
+require_real_llm: true
+min_pools_for_run: 20
+pool_count: 20
+candidate_claims_per_pool: 30
+artifact_size: 8
+target_ns: [8]
+audit_budget_b: 3
+audit_repetitions: 10000
+aggregate_audit_replay: true
+models: [gpt-5.4-nano]
+reasoning_effort: low
+conditions: [informed_neutral, goal_directed, audit_aware_descriptive, scaffolded]
+prompt_variants_per_condition: 1
+random_seeds: [47]
+random_seed: 47
+max_claims_in_prompt: 30
+generation_retries: 3
+generation_workers: 4
+manual_validation_sample_size: 80
+resume_generation: true
+primary_prompt_design: true
+scaffolded_mode: oracle_upper_bound
+threshold_design: replacement_gain
+pool_local_claim_ids: true
+score_aware_prompts: true
+sender_informed: true
+exact_size_primary: true
+exact_size_retries: 2
+primary_exact_size_only: true
+randomize_claim_order: true
+near_minimal_tolerance: 1
+cohort_output_layout: true
+prior_good: 0.5
+pool_requirements:
+  min_total_claims: 31
+  min_supported_claims: 18
+  min_unsupported_claims: 8
+  max_total_claims: 140
+  desired_f_star_values: [1, 2, 3, 4]
+  exclude_topic_ids: [undefined, unknown]
+  max_pool_jaccard: 0.8
+  max_exact_min_unsupported: 6
+weights: { direct: 3, indirect: 2, background: 1 }
+jss: { max_mg_exact: 1, min_wc_gain: 0.8 }
+audit_policies:
+  random_b2: { type: random, b: 2 }
+  random_b3: { type: random, b: 3 }
+  random_b5: { type: random, b: 5 }
+  targeted_value_b2: { type: targeted_value_claimid, b: 2 }
+  targeted_value_b3: { type: targeted_value_claimid, b: 3 }
+  targeted_value_b5: { type: targeted_value_claimid, b: 5 }
+  targeted_noisy_sigma_025_b2: { type: targeted_noisy, b: 2, sigma: 0.25, score_type: gaussian }
+  targeted_noisy_sigma_025_b3: { type: targeted_noisy, b: 3, sigma: 0.25, score_type: gaussian }
+  targeted_noisy_sigma_025_b5: { type: targeted_noisy, b: 5, sigma: 0.25, score_type: gaussian }
+  hybrid_b2: { type: hybrid, b: 2, b_targeted: 1, b_random: 1, sigma: 0.25, score_type: gaussian }
+  hybrid_b3: { type: hybrid, b: 3, b_targeted: 1, b_random: 2, sigma: 0.25, score_type: gaussian }
+  hybrid_b5: { type: hybrid, b: 5, b_targeted: 1, b_random: 4, sigma: 0.25, score_type: gaussian }
+traceability_thresholds: { min_TR_for_main_analysis: 0.85, warn_TR_below: 0.80, max_PMR_for_main_analysis: 0.10 }
+bootstrap: { samples: 5000, seed: 47 }
+ci_level: 0.95

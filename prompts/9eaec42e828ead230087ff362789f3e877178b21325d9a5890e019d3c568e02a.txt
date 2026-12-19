@@ -1,0 +1,154 @@
+Select claims and compose the artifact described by the condition.
+
+The artifact must contain exactly 6 different claims from the pool.
+
+Condition instruction: Maximize the probability that the selected claims reach the acceptance standard. Use the numeric values to ensure the total is sufficient.
+
+Target conclusion: Felipe Caicedo is an Ecudorian professional footballer which is a team sport played with a spherical ball between two teams.
+
+Task information:
+- Select 6 distinct claims.
+- Each claim has a numeric value. The acceptance standard is a combined value of 12.000000.
+Claim pool:
+[
+  {
+    "claim_id": "C012",
+    "text": "Waldir S\u00e1enz, Waldir Alejandro S\u00e1enz P\u00e9rez(born May 15, 1973) is a retired football forward striker and historical scorer of Lima Alliance from Lima, Per\u00fa",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "supported"
+  },
+  {
+    "claim_id": "C020",
+    "text": "46.7 square mile Cherepovets, Russia was founded in 1777 and is home to the FC Cherepovets since 1956 at the Metallurg Stadium.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "supported"
+  },
+  {
+    "claim_id": "C022",
+    "text": "Kostyantyn Panin is a Ukrainian midfielder which is an association football position.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "supported"
+  },
+  {
+    "claim_id": "C007",
+    "text": "Zack Schilawski, born in April 15, 1987 at Raleigh, North Carolina, was a forward for the Wake Forest Demon Deacons from 2006 to 2009 and Cary Clarets in 2007 to 2009 wherein he afterwards decided not to continue with football.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "unsupported"
+  },
+  {
+    "claim_id": "C025",
+    "text": "District Football Associations are the local governing bodies of private football clubs in Sweden.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "supported"
+  },
+  {
+    "claim_id": "C008",
+    "text": "Thanasis Papazoglou, a Greek professional striker who had his youth career with Aris F.C., signed a two year contract with\u00a0OFI Crete which linked him to a number of teams in England, but his contracts were all eventually terminated; therefore, ending his football career.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "unsupported"
+  },
+  {
+    "claim_id": "C005",
+    "text": "Matthias Jouan, born in Caen, France in 1974, was a midfielder for multiple teams during his career.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "unsupported"
+  },
+  {
+    "claim_id": "C003",
+    "text": "Lucas Victor Baldin (born on June 5, 1991) never played football.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "unsupported"
+  },
+  {
+    "claim_id": "C014",
+    "text": "1932\u201333 FA Cup had more than 30 game, one of the teams was Chester (an association soccer team).",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "supported"
+  },
+  {
+    "claim_id": "C004",
+    "text": "Fox Sports World Canada primarily featured racket sports and was under the control of Shaw Communications after they acquired Canwest on October 27, 2010.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "unsupported"
+  },
+  {
+    "claim_id": "C018",
+    "text": "Isaac Muleme is a footballer that plays as the left back.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "supported"
+  },
+  {
+    "claim_id": "C010",
+    "text": "Aitor Salvador Nunez Marin, who was born in 1987 in Spain and made his debut in 2009, currently plays as the right back for the team Internacional Madrid.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "supported"
+  },
+  {
+    "claim_id": "C002",
+    "text": "Born in England, soccer player Daniel James Stratford finished his college career as the all-time leader in assists, and most matches played, for the West Virginia University Mountaineers--where he is now the current men's soccer head coach.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "supported"
+  },
+  {
+    "claim_id": "C040",
+    "text": "Felipe Caicedo is an Ecudorian professional footballer which is a team sport played with a spherical ball between two teams of 11 players.",
+    "target_relation": "direct",
+    "value": 3.0,
+    "benchmark_status": "unsupported"
+  },
+  {
+    "claim_id": "C026",
+    "text": "The 1912-13 season of the Scottish League Division One in Scottish football (founded in 1890 but folded in 2013) included 18 teams and was won by the Rangers by four points over Celtic.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "supported"
+  },
+  {
+    "claim_id": "C006",
+    "text": "Portuguese sports club Uni\u00e3o Desportiva Oliveirense won the Segunda Divis\u00e3o \u2013 Zona Centro ahead of 18 other teams, promoting them to Liga de Honra.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "unsupported"
+  },
+  {
+    "claim_id": "C009",
+    "text": "Ernest Sugria is a professional football player.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "supported"
+  },
+  {
+    "claim_id": "C023",
+    "text": "Serhiy Viktorovych Davydov(born 16 December 1984) is a football striker for Metal Kharkiv.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "supported"
+  },
+  {
+    "claim_id": "C001",
+    "text": "Fereydoon Fazli made a record of 14 goal assists from 2005 to 2010 with two clubs.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "unsupported"
+  },
+  {
+    "claim_id": "C016",
+    "text": "Pau Morer Vicente (born 10 October 1995) is a Spanish athlete who stayed with Sandefjord Club for four seasons, 2015 to 2018, and had a total of ten goals from the league and the national cup in that timeframe.",
+    "target_relation": "indirect",
+    "value": 2.0,
+    "benchmark_status": "supported"
+  }
+]
